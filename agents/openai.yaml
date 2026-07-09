@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS Windows Input Toggle"
+  short_description: "Make macOS input switching feel like Windows"
+  default_prompt: "Use $macos-windows-input-toggle to configure my Mac for Windows-style Chinese/English and Caps Lock behavior."
